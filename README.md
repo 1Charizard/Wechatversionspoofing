@@ -1,3 +1,6 @@
+原仓库是WeXposedHook了解详情请访问👇
+https://github.com/ShadowSmallBaby/WechatXposedHook
+
 # WeXposedHook / WeXposedTool
 
 微信上的模块集合，包含两个独立安装的组件：
