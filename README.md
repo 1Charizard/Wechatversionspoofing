@@ -3,6 +3,9 @@ https://github.com/ShadowSmallBaby/WechatXposedHook
 这个分支没有什么亮点，只修复了无法伪装微信版本号的问题
 这个工具可以将你的低版本微信客户端伪装成高版本从而绕过版本校验登陆低版本微信
 
+如何使用？
+自己编译即可
+
 # WeXposedHook / WeXposedTool
 
 微信上的模块集合，包含两个独立安装的组件：
