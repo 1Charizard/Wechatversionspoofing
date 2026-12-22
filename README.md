@@ -1,5 +1,6 @@
 原仓库是WeXposedHook了解详情请访问👇
 https://github.com/ShadowSmallBaby/WechatXposedHook
+这个分支没有什么亮点，只修复了无法伪装微信版本号的问题。
 
 # WeXposedHook / WeXposedTool
 
